@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #f4f9f4; --surface: #ffffff; --border: #d6e8d6;
+  --accent: #2e8b57; --accent2: #52c47a; --accent-light: #e8f5e9;
+  --text: #1a2e1a; --muted: #7a9e7a; --danger: #e53935;
+  --radius: 12px; --mono: 'Space Mono', monospace; --sans: 'Syne', sans-serif;
+  --shadow: 0 2px 12px rgba(46,139,87,0.08);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: radial-gradient(circle, #b2dfb2 1px, transparent 1px);
+  background-size: 28px 28px;
+  opacity: 0.35;
+}

@@ -1,0 +1,32 @@
+.modal-overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.3);
+  backdrop-filter: blur(4px);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 36px 32px;
+  text-align: center;
+  max-width: 320px; width: 100%;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+  animation: fadeUp 0.25s ease;
+}
+
+.modal-icon { font-size: 36px; margin-bottom: 14px; color: #e53935; }
+.modal h3   { font-size: 20px; font-weight: 800; margin-bottom: 8px; }
+.modal p    { color: var(--muted); font-size: 13px; margin-bottom: 24px; }
+.modal-actions { display: flex; gap: 10px; justify-content: center; }
+
+.btn-danger {
+  background: #e53935; color: #fff; border: none;
+  border-radius: 8px; padding: 10px 20px;
+  font-family: var(--sans); font-weight: 700; font-size: 14px;
+  cursor: pointer; transition: opacity .15s;
+}
+
+.btn-danger:hover { opacity: .85; }
